@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "/Library/Frameworks/Python.framework/Versions/3.15/bin/python3",
+  "code-runner.executorMap": {
+    "python": "/Library/Frameworks/Python.framework/Versions/3.15/bin/python3 -u"
+  },
+  "code-runner.runInTerminal": true,
+  "code-runner.respectShebang": false
+}
